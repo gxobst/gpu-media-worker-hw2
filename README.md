@@ -1,5 +1,7 @@
 # GPU Media Worker (HW2)
 
+> Homework 2 submission for [DataTalksClub / Production AI Agents for Media Generation](https://github.com/DataTalksClub/production-ai-agents-for-media-generation.git).
+
 An AI media-generation agent and automated visual quality judge for creating brief-compliant idiom flashcard illustrations on spot cloud GPUs. It helps AI engineers and course developers generate multiple prompt variations in a single GPU job and filter out off-brief images before committing to expensive video generation.
 
 ## Problem
