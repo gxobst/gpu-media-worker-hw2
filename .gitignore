@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Generated media, job outputs, and runtime shims
+out/
+certifi_win32.py
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDEs and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

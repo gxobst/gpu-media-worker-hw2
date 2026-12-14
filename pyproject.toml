@@ -1,0 +1,32 @@
+[project]
+name = "gpu-media-worker-hw2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "guo", email = "guo.xu@student.hs-anhalt.de" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pydantic>=2.7,<3",
+    "pyyaml>=6.0,<7",
+    "typer>=0.12,<1",
+    "rich>=13.7,<15",
+    "requests>=2.31,<3",
+    "openai>=3.31,<4",
+    "pillow>=13,<15",
+    "segno>=1.6,<2",
+    "boto3>=1.35,<2",
+    "pydantic-ai-slim[openai,mcp]>=2.70,<3",
+    "mcp>=2,<3",
+    "python-dotenv>=1.2.4",
+    "nebius-serverless>=0.2.1,<0.3",
+    "ipykernel>=7.4.0",
+]
+
+[project.scripts]
+gpu-media-worker-hw2 = "gpu_media_worker_hw2:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
